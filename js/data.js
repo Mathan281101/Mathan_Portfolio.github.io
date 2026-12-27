@@ -98,7 +98,7 @@ export const PERSONAL_PROJECTS = [
     actions: [
       {
         label: "Download APK",
-        url: "./app-debug.apk",
+        url: "https://github.com/Mathan281101/Mathan_Portfolio.github.io/releases/download/v1.0/app-debug.apk",
         download: true,
         variant: "purple"
       }
