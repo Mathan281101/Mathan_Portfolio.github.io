@@ -1,904 +1,493 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
-  <!-- Basic Meta -->
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>
-    Mathan M | Frontend Developer | React, JavaScript & UI Developer Portfolio
-  </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mathan M — Frontend &amp; Mobile App Developer (React &amp; Angular)</title>
+  <meta name="description" content="Frontend &amp; Mobile Developer with nearly 3 years of production experience crafting React, Angular, React Native &amp; Ionic apps. Bengaluru, Remote &amp; Tamil Nadu.">
+  <meta name="author" content="Mathan M">
+  <link rel="canonical" href="https://mathan-portfolio-github-io.vercel.app/">
 
-  <!-- Google Site Verification -->
-  <meta name="google-site-verification" content="4I1xTHSekvuPyEdwcAcCXs2vJFJzQCECTmq_fVCDNVY" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mathan M — Frontend &amp; Mobile App Developer (React &amp; Angular)">
+  <meta property="og:description" content="Nearly 3 years of production experience crafting scalable React, Angular, React Native &amp; Ionic apps.">
+  <meta property="og:url" content="https://mathan-portfolio-github-io.vercel.app/">
+  <meta property="og:image" content="https://mathan-portfolio-github-io.vercel.app/image/mathan.jpeg">
 
-  <!-- SEO Meta Tags -->
-  <meta name="description"
-    content="Hi, I'm Mathan M — a passionate Frontend & UI Developer specializing in React, JavaScript, HTML, and CSS. I design and build responsive, modern, and interactive websites that deliver exceptional user experiences." />
-  <meta name="keywords"
-    content="Mathan M, Mathan Frontend Developer, Mathan UI Developer, React Developer, JavaScript Developer, Web Developer, Frontend Engineer, HTML CSS JS Expert, Portfolio Website, Responsive Design, Freelance Developer, Frontend Developer in India" />
-  <meta name="author" content="Mathan M" />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://mathan-portfolio-github-io.vercel.app/" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mathan M — Frontend &amp; Mobile App Developer">
+  <meta name="twitter:description" content="Crafting scalable React, Angular, React Native &amp; Ionic applications.">
+  <meta name="twitter:image" content="https://mathan-portfolio-github-io.vercel.app/image/mathan.jpeg">
 
-  <!-- Open Graph (for Facebook, LinkedIn, etc.) -->
-  <meta property="og:title" content="Mathan M | Frontend & UI Developer" />
-  <meta property="og:description"
-    content="Explore Mathan's professional portfolio — Frontend & UI Developer skilled in React, JavaScript, and responsive web design." />
-  <meta property="og:url" content="https://mathan-portfolio-github-io.vercel.app/" />
-  <meta property="og:image" content="https://mathan-portfolio-github-io.vercel.app/preview.png" />
-  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171717' stroke='%23A66BFF' stroke-width='3'/%3E%3Cpath d='M16 46V18h7l9 15 9-15h7v28h-7V29l-9 14-9-14v17h-7z' fill='%23fff21a'/%3E%3C/svg%3E">
 
-  <!-- Twitter Card (Social Media Sharing) -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mathan M | Frontend & UI Developer" />
-  <meta name="twitter:description"
-    content="Modern web projects by Mathan — expert in React, JavaScript, HTML, CSS, and UI design." />
-  <meta name="twitter:image" content="https://mathan-portfolio-github-io.vercel.app/preview.png" />
+  <!-- Preconnects -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 
-  <!-- Schema.org JSON-LD (For Google Rich Snippets) -->
+  <!-- Google Fonts: Plus Jakarta Sans, Caveat, JetBrains Mono -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
       {
-        "@context": "https://schema.org",
         "@type": "Person",
+        "@id": "https://mathan-portfolio-github-io.vercel.app/#person",
         "name": "Mathan M",
-        "url": "https://mathan-portfolio-github-io.vercel.app/",
-        "sameAs": [
-          "https://github.com/mathan-portfolio-github-io",
-          "https://www.linkedin.com/in/mathan-frontend-developer/"
-        ],
-        "jobTitle": "Frontend Developer | UI Developer | React Developer",
+        "jobTitle": "Frontend & Mobile App Developer",
         "worksFor": {
           "@type": "Organization",
-          "name": "Freelancer / Skandavel Digital"
+          "name": "BotRecruits"
         },
-        "description": "Frontend and UI Developer experienced in React, JavaScript, HTML, and CSS. Builds user-friendly, responsive, and modern web applications.",
-        "image": "https://mathan-portfolio-github-io.vercel.app/preview.png"
+        "email": "mailto:Mathan281101@gmail.com",
+        "telephone": "+91 96261 32321",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bengaluru",
+          "addressCountry": "IN"
+        },
+        "url": "https://mathan-portfolio-github-io.vercel.app/",
+        "sameAs": [
+          "https://linkedin.com/in/mathan-m-658513220",
+          "https://github.com/Mathan281101"
+        ],
+        "knowsAbout": [
+          "React.js",
+          "Angular",
+          "TypeScript",
+          "JavaScript",
+          "React Native",
+          "Ionic",
+          "Tailwind CSS",
+          "Material UI",
+          "Express.js",
+          "Supabase",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://mathan-portfolio-github-io.vercel.app/#website",
+        "url": "https://mathan-portfolio-github-io.vercel.app/",
+        "name": "Mathan M Portfolio",
+        "author": {
+          "@id": "https://mathan-portfolio-github-io.vercel.app/#person"
+        }
       }
-    </script>
+    ]
+  }
+  </script>
 
-  <!-- ✅ Favicon (Browser Tab Logo) -->
-  <link rel="icon" type="image/png" href="./image/logo.png" />
-
-  <!-- CSS Libraries -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
-  <link rel="stylesheet" href="css/index.css" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- GSAP & Plugins (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollToPlugin.min.js" defer></script>
+  <script type="module" src="./js/main.js"></script>
 </head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="70" tabindex="0">
-  <!-- Header Start -->
-  <header>
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-      <div class="container">
-        <a class="navbar-brand" href="#home">
-          <span>MyPortfolio</span>
-        </a>
-        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
-          data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+  <!-- Sticky Navbar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-lockup" aria-label="Mathan M Home">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="11" fill="#202020" stroke="rgba(255,255,255,0.12)"/>
+          <path d="M9 29V11L20 22L31 11V29" stroke="#fff21a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="20" cy="11" r="2.8" fill="#A66BFF"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Mathan M</span>
+          <span class="brand-role">Frontend Developer</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to light theme" title="Toggle theme">
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
         </button>
 
-        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-link active" href="#home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#about">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#experience">Experience</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#skills">Skills</a>
-            </li>
-            <!-- <li class="nav-item">
-              <a class="nav-link" href="#projects">Projects</a>
-            </li> -->
-            <li class="nav-item">
-              <a class="nav-link" href="#education">Education</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact</a>
-            </li>
-          </ul>
-        </div>
+        <a href="#contact" class="btn-pill btn-pill--yellow nav-connect-btn" data-scroll-contact>
+          <span>Let&rsquo;s Connect</span>
+          <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+        </a>
+
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
       </div>
-    </nav>
+    </div>
   </header>
-  <!-- Header End -->
 
-  <section id="home" class="portfolio-container">
-    <!-- Left side content -->
-    <div class="content-side">
-      <h1>Hello, I'm <span class="highlight">Mathan M</span></h1>
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <a href="#home" class="mobile-drawer-link">Home</a>
+    <a href="#about" class="mobile-drawer-link">About</a>
+    <a href="#experience" class="mobile-drawer-link">Experience</a>
+    <a href="#projects" class="mobile-drawer-link">Projects</a>
+    <a href="#skills" class="mobile-drawer-link">Skills</a>
+    <a href="#education" class="mobile-drawer-link">Education</a>
+    <a href="#contact" class="mobile-drawer-link">Contact</a>
+    <a href="#contact" class="btn-pill btn-pill--yellow" data-scroll-contact>
+      <span>Let&rsquo;s Connect</span>
+      <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+    </a>
+  </div>
 
-      <div class="roles-container">
-        <div class="role-tag">UI Developer</div>
-        <div class="role-tag">Frontend Developer</div>
-        <div class="role-tag">React Developer</div>
-        <div class="role-tag">Angular Developer</div>
-        <div class="role-tag">Mobile App Developer</div>
-      </div>
+  <main id="main-content">
+    <!-- 1. Home (Hero Section) -->
+    <section id="home" class="hero">
+      <div class="dot-grid dot-grid--tr" aria-hidden="true"></div>
+      <div class="dot-grid dot-grid--bl" aria-hidden="true"></div>
 
-      <p class="description">
-        I specialize in building scalable, responsive web and mobile applications using Angular, React, Ionic, and React Native. Bridging clean architecture with modern UI design, I craft seamless digital experiences that balance aesthetics and performance.
-      </p>
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-greeting" data-hero-stagger>Hello, I&rsquo;m</p>
+          <h1 class="hero-name" data-hero-stagger>Mathan M</h1>
+          <h2 class="hero-role" data-hero-stagger>
+            <span class="accent-yellow">Frontend</span> &amp; <span class="accent-purple">Mobile</span> Developer
+          </h2>
+          <p class="hero-bio" data-hero-stagger>
+            Nearly 3 years of production experience crafting scalable React, Angular, React Native &amp; Ionic apps.
+          </p>
 
-      <div class="buttons">
-        <a href="#experience" class="btn primary">
-          <i class="fas fa-briefcase"></i> View My Work
-        </a>
-        <a href="#contact" class="btn secondary">
-          <i class="fas fa-paper-plane"></i> Contact Me
-        </a>
-      </div>
+          <div class="hero-ctas" data-hero-stagger>
+            <a href="#experience" class="btn-pill btn-pill--yellow">
+              <span>View My Work</span>
+              <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#contact" class="btn-pill btn-pill--outline" data-scroll-contact>
+              <span>Hire Me</span>
+              <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
 
-      <div class="social-icons">
-        <a href="https://www.linkedin.com/in/mathan-m-658513220/" target="_blank" title="LinkedIn">
-          <i class="fab fa-linkedin-in"></i>
-        </a>
-        <a href="https://github.com/Mathan281101" target="_blank" title="GitHub">
-          <i class="fab fa-github"></i>
-        </a>
-      </div>
-    </div>
-
-    <!-- Right side image -->
-    <div class="image-side">
-      <img src="./image/mathan.jpeg" alt="Mathan M - UI/Frontend Developer" />
-    </div>
-
-    <!-- Scroll indicator -->
-    <div class="scroll-indicator">
-      <i class="fas fa-chevron-down"></i>
-    </div>
-  </section>
-
-  <section class="about-section" id="about">
-    <div class="container">
-      <div class="about-content">
-        <div class="about-image">
-          <div class="image-wrapper">
-            <img src="./image/mathan.jpeg" alt="Mathan - Web & Mobile Developer" class="profile-image" />
-            <div class="image-overlay"></div>
-            <div class="social-links">
-              <a href="https://github.com/Mathan281101" target="_blank" class="social-icon"><i
-                  class="fab fa-github"></i></a>
-              <a href="https://www.linkedin.com/in/mathan-m-658513220/" target="_blank" class="social-icon"><i
-                  class="fab fa-linkedin-in"></i></a>
-              <a href="mailto:mathan281101@gmail.com" class="social-icon">
-                <i class="fas fa-envelope"></i>
-              </a>
-            </div>
+          <div class="social-row" data-hero-stagger>
+            <a href="https://linkedin.com/in/mathan-m-658513220" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn profile" title="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://github.com/Mathan281101" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub profile" title="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <button type="button" class="social-icon-btn" data-copy="Mathan281101@gmail.com" data-copy-label="Email" aria-label="Copy Email address" title="Copy Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </button>
+            <button type="button" class="social-icon-btn" data-copy="+91 96261 32321" data-copy-label="Phone" aria-label="Copy Phone number" title="Copy Phone">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </button>
           </div>
         </div>
 
-        <div class="about-text">
-          <div class="section-header">
-            <h2 class="section-title">About Me</h2>
-            <div class="divider"></div>
-          </div>
+        <div class="hero-visual">
+          <div class="hero-blob-stage">
+            <!-- Dark-Studio Ambient Radial Glow -->
+            <div class="hero-ambient-glow" data-hero-blob aria-hidden="true"></div>
 
-          <div class="about-details">
-            <p class="intro-text">
-              Hello! I'm <span class="highlight">Mathan M</span>, a passionate
-              <span class="highlight">Frontend & Mobile App Developer</span> based in
-              <span class="highlight">Bengaluru, India</span>, dedicated to crafting exceptional digital experiences.
-            </p>
+            <img
+              src="./image/mathan_background_remove.png"
+              alt="Mathan M — Frontend and Mobile Developer"
+              class="hero-portrait-cutout"
+              width="360"
+              height="400"
+              fetchpriority="high"
+            >
 
-            <div class="skills-section">
-              <h3 class="skills-title">My Technical Expertise</h3>
-              <div class="skills-grid">
-                <div class="skill-item">
-                  <i class="fas fa-code skill-icon"></i>
-                  <span>Frontend Development (Angular & React)</span>
-                </div>
-                <div class="skill-item">
-                  <i class="fas fa-mobile-alt skill-icon"></i>
-                  <span>Mobile Applications (Ionic & React Native)</span>
-                </div>
-                <div class="skill-item">
-                  <i class="fas fa-plug skill-icon"></i>
-                  <span>REST API & State Management</span>
-                </div>
-                <div class="skill-item">
-                  <i class="fas fa-layer-group skill-icon"></i>
-                  <span>Enterprise UI & Component Systems</span>
-                </div>
-              </div>
+            <!-- Handwritten Script Callout -->
+            <div class="doodle-callout doodle-callout--hero" data-floating-doodle>
+              <span>Building Clean<br>Experiences</span>
+              <svg width="130" height="22" viewBox="0 0 130 22" fill="none" aria-hidden="true">
+                <path d="M4 14C34 5 82 4 124 12" stroke="#fff21a" stroke-width="3" stroke-linecap="round"/>
+              </svg>
             </div>
 
-            <p class="description-text">
-              Currently working as an <strong>Angular Developer – Level 1 at BotŘecruits</strong>, I bring hands-on
-              experience in building enterprise-grade web applications and cross-platform mobile applications using
-              <strong>Angular, AngularJS, Ionic, DevExtreme, React, React Native, TypeScript, and JavaScript</strong>.
-            </p>
-
-            <p class="description-text">
-              From building complex modal steppers, dynamic multi-step forms, and real-time exam applications to
-              enhancing ESS (Employee Self Service) web portals and mobile applications, I specialize in delivering
-              scalable frontend architectures, pixel-perfect UI designs, and seamless API integrations.
-            </p>
-
-            <p class="description-text">
-              What sets me apart is my <strong>problem-solving mindset</strong> and commitment to <strong>continuous
-                learning</strong>. I stay at the forefront of modern web & mobile technologies to deliver
-              high-performance, user-centric solutions.
-            </p>
-
-            <div class="action-buttons">
-              <a href="#contact" class="btn-primary">Contact Me</a>
-              <a href="./Mathan_M_Frontend_Developer.pdf" download="Mathan_M_Frontend_Developer"
-                class="btn-secondary">Download CV</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="experience-section" id="experience">
-    <div class="container">
-      <h2 class="section-title">Professional Experience</h2>
-
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-marker">
-            <div class="timeline-icon">
-              <i class="fas fa-briefcase"></i>
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="experience-header">
-              <div>
-                <h3 class="company-name">
-                  <a href="http://www.botrecruits.com/" target="_blank">
-                    BotŘecruits
-                  </a>
-                </h3>
-
-                <span class="company-location">
-                  <i class="fas fa-map-marker-alt"></i>
-                  Bengaluru, Karnataka, India (On-site)
-                </span>
-              </div>
-
-              <span class="experience-period">
-                Mar 2026 – Present
-              </span>
-            </div>
-
-            <div class="experience-details">
-              <span class="job-title">
-                Angular Developer – Level 1
-              </span>
-
-              <div class="job-responsibilities">
-
-                <h5>🔹 Frontend Development</h5>
-                <ul>
-                  <li>
-                    Building responsive and user-friendly interfaces using Angular.
-                  </li>
-                  <li>
-                    Developing and maintaining reusable Angular components and services.
-                  </li>
-                  <li>
-                    Integrating REST APIs for dynamic data handling and seamless frontend-backend communication.
-                  </li>
-                  <li>
-                    Enhancing application performance, maintainability, and overall code quality.
-                  </li>
-                  <li>
-                    Collaborating with cross-functional teams to deliver scalable frontend features.
-                  </li>
-                </ul>
-
-                <h5>🔹 StaffinGo Website</h5>
-                <ul>
-                  <li>
-                    Contributed to the development and maintenance of the company website using Angular.
-                  </li>
-                  <li>
-                    Built and improved responsive UI components and frontend functionality.
-                  </li>
-                  <li>
-                    Worked on UI improvements, bug fixes, and performance enhancements.
-                  </li>
-                  <li>
-                    <a href="https://staffinggo.in/" target="_blank">
-                      🌐 View StaffinGo Website
-                    </a>
-                  </li>
-                </ul>
-
-                <h5>🔹 ESS Web & Mobile Applications</h5>
-                <ul>
-                  <li>
-                    Working on the ESS Core and ESS Client websites, fixing UI issues and resolving application bugs.
-                  </li>
-                  <li>
-                    Developing and maintaining frontend features using Angular and AngularJS.
-                  </li>
-                  <li>
-                    Working with DevExtreme components to build and enhance enterprise application interfaces.
-                  </li>
-                  <li>
-                    Currently working on UI and design improvements for the Ionic Angular mobile application.
-                  </li>
-                  <li>
-                    Integrating APIs and improving the usability and responsiveness of the mobile application.
-                  </li>
-                  <li>
-                    <a href="https://play.google.com/store/apps/details?id=app.ess.id" target="_blank">
-                      📱 View ESS Mobile App on Google Play
-                    </a>
-                  </li>
-                </ul>
-
-              </div>
-
-              <div class="tech-stack">
-                <h4>Technologies Used:</h4>
-
-                <div class="tech-tags">
-                  <span>Angular</span>
-                  <span>AngularJS</span>
-                  <span>Ionic</span>
-                  <span>DevExtreme</span>
-                  <span>TypeScript</span>
-                  <span>JavaScript</span>
-                  <span>HTML</span>
-                  <span>CSS</span>
-                  <span>REST APIs</span>
-                  <span>Responsive Design</span>
-                  <span>Component Development</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="experience-links">
-              <a href="https://www.linkedin.com/company/botrecruits-ai/" target="_blank" class="social-link">
-                <i class="fab fa-linkedin-in"></i>
-                BotŘecruits LinkedIn
-              </a>
-
-              <a href="https://www.linkedin.com/company/easybillnpay/" target="_blank" class="social-link">
-                <i class="fab fa-linkedin-in"></i>
-                EasyBillNPay LinkedIn
-              </a>
-
-              <a href="https://staffinggo.in/" target="_blank" class="company-link">
-                <i class="fas fa-external-link-alt"></i>
-                StaffinGo Website
-              </a>
-
-              <a href="https://play.google.com/store/apps/details?id=app.ess.id" target="_blank" class="social-link">
-                <i class="fab fa-google-play"></i>
-                ESS Mobile App
-              </a>
-            </div>
-          </div>
-        </div>
-
-
-        <!-- Previous Experience -->
-        <div class="timeline-item">
-          <div class="timeline-marker">
-            <div class="timeline-icon">
-              <i class="fas fa-briefcase"></i>
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="experience-header">
-              <div>
-                <h3 class="company-name">
-                  <a href="https://skandavelwebtech.com/" target="_blank">
-                    Skandavel WebTech
-                  </a>
-                </h3>
-
-                <span class="company-location">
-                  <i class="fas fa-map-marker-alt"></i>
-                  Tuticorin, India (Remote)
-                </span>
-              </div>
-
-              <span class="experience-period">
-                Dec 2023 – Feb 2026
-              </span>
-            </div>
-
-            <div class="experience-details">
-              <span class="job-title">
-                Frontend & Mobile App Developer
-              </span>
-
-              <div class="job-responsibilities">
-
-                <h5>🔹 ConnectMe Project</h5>
-                <ul>
-                  <li>
-                    Developed Customer and Admin Portals using React.js and MUI.
-                  </li>
-                  <li>
-                    Built modal-based steppers, conditional forms, and reusable components.
-                  </li>
-                  <li>
-                    Integrated REST APIs and optimized UI/UX.
-                  </li>
-                  <li>
-                    Ensured responsive design and cross-browser compatibility.
-                  </li>
-                </ul>
-
-                <h5>🔹 Skewb Works Website & Mobile App</h5>
-                <ul>
-                  <li>
-                    Fixed UI bugs and improved responsiveness using React.js and React Native.
-                  </li>
-                  <li>
-                    Integrated APIs and enhanced mobile usability.
-                  </li>
-                  <li>
-                    Maintained clean and reusable frontend architecture.
-                  </li>
-                </ul>
-
-                <h5>🔹 Skandavel Digital Website</h5>
-                <ul>
-                  <li>
-                    Designed responsive frontend using React.js and MUI.
-                  </li>
-                  <li>
-                    Worked with designers to implement pixel-perfect UI.
-                  </li>
-                  <li>
-                    Improved performance and scalability.
-                  </li>
-                </ul>
-
-                <h5>🔹 NEET MCQ App</h5>
-                <ul>
-                  <li>
-                    Developed a NEET exam preparation app using React Native.
-                  </li>
-                  <li>
-                    Integrated APIs for questions, answers, and real-time results.
-                  </li>
-                  <li>
-                    Implemented offline support and smooth server synchronization.
-                  </li>
-                  <li>
-                    <a href="https://play.google.com/store/apps/details?id=com.neetexam.elearn&pli=1" target="_blank">
-                      📱 View on Google Play
-                    </a>
-                  </li>
-                </ul>
-
-              </div>
-
-              <div class="tech-stack">
-                <h4>Technologies Used:</h4>
-
-                <div class="tech-tags">
-                  <span>React.js</span>
-                  <span>React Native</span>
-                  <span>MUI</span>
-                  <span>JavaScript</span>
-                  <span>HTML</span>
-                  <span>CSS</span>
-                  <span>REST APIs</span>
-                  <span>Responsive Design</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="experience-links">
-              <a href="https://www.linkedin.com/company/skandavel/" target="_blank" class="social-link">
-                <i class="fab fa-linkedin-in"></i>
-                LinkedIn Profile
-              </a>
-
-              <a href="https://skandavelwebtech.com/" target="_blank" class="company-link">
-                <i class="fas fa-external-link-alt"></i>
-                Company Website
-              </a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section id="skills" class="container" style="padding: 100px 20px">
-    <h2 class="text-center text-white section-title" style="font-size: 2.5rem; margin-bottom: 50px">
-      Technical Skills
-    </h2>
-
-    <div class="skills-gallery" style="
-          display: grid;
-          grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-          gap: 30px;
-          justify-items: center;
-        ">
-      <!-- Frontend Technologies -->
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://cdn.worldvectorlogo.com/logos/html-1.svg" alt="HTML5"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">HTML5</h3>
-      </div>
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://cdn.worldvectorlogo.com/logos/css-3.svg" alt="CSS3"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">CSS3</h3>
-      </div>
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://cdn.worldvectorlogo.com/logos/javascript-1.svg" alt="JavaScript"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">JavaScript</h3>
-      </div>
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="TypeScript"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">TypeScript</h3>
-      </div>
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">React</h3>
-      </div>
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"
-          alt="React Native"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">React Native</h3>
-      </div>
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://cdn.worldvectorlogo.com/logos/redux.svg" alt="Redux Toolkit"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">Redux Toolkit</h3>
-      </div>
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://cdn.worldvectorlogo.com/logos/tailwindcss.svg" alt="Tailwind CSS"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">Tailwind CSS</h3>
-      </div>
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://cdn.worldvectorlogo.com/logos/bootstrap-5-1.svg" alt="Bootstrap"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">Bootstrap</h3>
-      </div>
-
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://cdn.worldvectorlogo.com/logos/material-ui-1.svg" alt="MUI"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">Material UI</h3>
-      </div>
-
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-        <img src="https://cdn.worldvectorlogo.com/logos/git-icon.svg" alt="Git"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">Git</h3>
-      </div>
-
-      <!-- Angular -->
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg"
-          alt="Angular"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">Angular</h3>
-      </div>
-
-      <!-- Ionic -->
-      <div class="skill-card"
-        style="background: #2d2d2d; padding: 20px; border-radius: 10px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden;">
-        <div class="skill-card-hover"
-          style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%); opacity:0; transition: opacity 0.3s ease;">
-        </div>
-
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ionic/ionic-original.svg" alt="Ionic"
-          style="height: 80px; width: auto; margin-bottom: 15px; position: relative; z-index: 1; transition: transform 0.3s ease;" />
-
-        <h3 style="color: #fff; margin:0; position: relative; z-index: 1">Ionic</h3>
-      </div>
-
-    </div>
-
-    <div style="margin-top: 50px">
-      <h3 class="text-center text-white section-title" style="font-size: 1.8rem; margin-bottom: 30px">
-        Tools & Others
-      </h3>
-      <div style="
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-          ">
-        <span class="tool-badge"
-          style="background: #3a3a3a; color: #fff; padding: 10px 20px; border-radius: 20px; transition: all 0.3s ease;">VS
-          Code</span>
-        <span class="tool-badge"
-          style="background: #3a3a3a; color: #fff; padding: 10px 20px; border-radius: 20px; transition: all 0.3s ease;">Postman</span>
-        <span class="tool-badge"
-          style="background: #3a3a3a; color: #fff; padding: 10px 20px; border-radius: 20px; transition: all 0.3s ease;">JIRA</span>
-        <span class="tool-badge"
-          style="background: #3a3a3a; color: #fff; padding: 10px 20px; border-radius: 20px; transition: all 0.3s ease;">NPM</span>
-        <span class="tool-badge"
-          style="background: #3a3a3a; color: #fff; padding: 10px 20px; border-radius: 20px; transition: all 0.3s ease;">Android
-          Studio</span>
-        <span class="tool-badge"
-          style="background: #3a3a3a; color: #fff; padding: 10px 20px; border-radius: 20px; transition: all 0.3s ease;">REST
-          APIs</span>
-        <span class="tool-badge"
-          style="background: #3a3a3a; color: #fff; padding: 10px 20px; border-radius: 20px; transition: all 0.3s ease;">Axios</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- <section id="projects" style="padding:100px 20px; background-color: #1a1a2e;">
-    <div class="container">
-      <h2 class="section-title">My Projects</h2>
-
-      <div class="project-filters text-center mb-5">
-        <button class="filter-btn active" data-filter="all">All Projects</button>
-        <button class="filter-btn" data-filter="web">Web Development</button>
-        <button class="filter-btn" data-filter="mobile">Mobile App</button>
-      </div>
-
-      <div class="project-list">
-        <div class="project" data-category="web">
-          <div class="project-image-container">
-            <img src="https://via.placeholder.com/300x200?text=ConnectMe+Portal" alt="ConnectMe Portal"
-              class="project-image">
-            <div class="project-badge">Web</div>
-          </div>
-          <div class="project-details">
-            <h3><a href="#" target="_blank">ConnectMe Portal</a></h3>
-            <p class="project-description">Developed and maintained a scalable frontend application with a strong focus
-              on responsive UI design and dynamic multi-step forms.</p>
-            <div class="project-skills">
-              <span>React.js</span>
-              <span>MUI</span>
-              <span>REST APIs</span>
-              <span>Forms</span>
-            </div>
-            <div class="project-actions">
-              <a href="#" class="project-link deploy-link">
-                <i class="fas fa-external-link-alt"></i> Live Demo
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project" data-category="web mobile">
-          <div class="project-image-container">
-            <img src="https://via.placeholder.com/300x200?text=Skewb+Works" alt="Skewb Works" class="project-image">
-            <div class="project-badge">Web/Mobile</div>
-          </div>
-          <div class="project-details">
-            <h3><a href="#" target="_blank">Skewb Works</a></h3>
-            <p class="project-description">Enhanced dashboard and mobile UI by integrating REST APIs for real-time data
-              rendering and optimized performance.</p>
-            <div class="project-skills">
-              <span>React.js</span>
-              <span>React Native</span>
-              <span>Material UI</span>
-              <span>Performance</span>
-            </div>
-            <div class="project-actions">
-              <a href="#" class="project-link deploy-link">
-                <i class="fas fa-external-link-alt"></i> View Project
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project" data-category="mobile">
-          <div class="project-image-container">
-            <img src="https://via.placeholder.com/300x200?text=NEET+MCQ+App" alt="NEET MCQ App" class="project-image">
-            <div class="project-badge">Mobile</div>
-          </div>
-          <div class="project-details">
-            <h3><a href="https://play.google.com/store/apps/details?id=com.neetexam.elearn&pli=1" target="_blank">NEET
-                MCQ App</a></h3>
-            <p class="project-description">Build an API-driven quiz application supporting real-time question fetching,
-              answer submission, and result tracking.</p>
-            <div class="project-skills">
-              <span>React Native</span>
-              <span>State Flow</span>
-              <span>API Integration</span>
-              <span>UX Design</span>
-            </div>
-            <div class="project-actions">
-              <a href="https://play.google.com/store/apps/details?id=com.neetexam.elearn&pli=1" target="_blank"
-                class="project-link deploy-link">
-                <i class="fab fa-google-play"></i> App Store
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section> -->
-
-  <section class="education-section" id="education">
-    <div class="container">
-      <h2 class="section-title">Education</h2>
-      <div class="education-timeline">
-        <div class="education-item">
-          <div class="education-card">
-            <div class="education-main">
-              <span class="education-year">2015 - 2016</span>
-              <h3 class="education-degree">SSLC (10th)</h3>
-              <p class="education-institution">AMALA HIGH SCHOOL</p>
-            </div>
-            <div class="education-details">
-              <p class="education-percentage">Percentage: 85.8%</p>
-              <div class="education-progress">
-                <div class="progress-bar" style="width: 85.8%"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="education-item">
-          <div class="education-card">
-            <div class="education-main">
-              <span class="education-year">2018 - 2019</span>
-              <h3 class="education-degree">HSC (12th)</h3>
-              <p class="education-institution">M N M S P S N HR SEC SCHOOL</p>
-            </div>
-            <div class="education-details">
-              <p class="education-percentage">Percentage: 60.83%</p>
-              <div class="education-progress">
-                <div class="progress-bar" style="width: 60.83%"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="education-item">
-          <div class="education-card">
-            <div class="education-main">
-              <span class="education-year">2019 - 2023</span>
-              <h3 class="education-degree">B.E - Computer Science</h3>
-              <p class="education-institution">
-                SETHU INSTITUTE OF TECHNOLOGY
-              </p>
-            </div>
-            <div class="education-details">
-              <p class="education-cgpa">CGPA: 8.031</p>
-              <div class="education-progress">
-                <div class="progress-bar" style="width: 80.31%"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact-section" id="contact">
-    <div class="container">
-      <h2 class="section-title">Get In Touch</h2>
-      <div class="contact-wrapper">
-        <form class="contact-form">
-          <div class="form-group">
-            <div class="input-field floating">
-              <input type="text" id="name" required />
-              <label for="name">Your Name</label>
-              <div class="underline"></div>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group half-width">
-              <div class="input-field floating">
-                <input type="email" id="email" required />
-                <label for="email">Email Address</label>
-                <div class="underline"></div>
-              </div>
-            </div>
-
-            <div class="form-group half-width">
-              <div class="input-field floating">
-                <input type="tel" id="phone" required />
-                <label for="phone">Phone Number</label>
-                <div class="underline"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <div class="input-field floating">
-              <textarea id="message" rows="4" required></textarea>
-              <label for="message">Your Message</label>
-              <div class="underline"></div>
-            </div>
-          </div>
-
-          <button type="submit" class="submit-btn">
-            <span>Send Message</span>
-            <svg width="34" height="34" viewBox="0 0 74 74" fill="none">
-              <circle cx="37" cy="37" r="35.5" stroke="white" stroke-width="3"></circle>
-              <path
-                d="M25 35.5C24.1716 35.5 23.5 36.1716 23.5 37C23.5 37.8284 24.1716 38.5 25 38.5V35.5ZM49.0607 38.0607C49.6464 37.4749 49.6464 36.5251 49.0607 35.9393L39.5147 26.3934C38.9289 25.8076 37.9792 25.8076 37.3934 26.3934C36.8076 26.9792 36.8076 27.9289 37.3934 28.5147L45.8787 37L37.3934 45.4853C36.8076 46.0711 36.8076 47.0208 37.3934 47.6066C37.9792 48.1924 38.9289 48.1924 39.5147 47.6066L49.0607 38.0607ZM25 38.5L48 38.5V35.5L25 35.5V38.5Z"
-                fill="white"></path>
+            <!-- Minimal SVG Spark Doodles -->
+            <svg class="doodle-sparks" width="54" height="54" viewBox="0 0 54 54" fill="none" aria-hidden="true" data-floating-doodle>
+              <path d="M26 4L28 16M40 12L32 20M48 26L36 27" stroke="#fff21a" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="14" cy="36" r="3" fill="#A66BFF"/>
             </svg>
-          </button>
-        </form>
+          </div>
+        </div>
       </div>
+    </section>
+
+    <!-- 2. About Me -->
+    <section id="about" class="section">
+      <div class="dot-grid dot-grid--tr" aria-hidden="true"></div>
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-blob-frame">
+            <div class="about-blob-backdrop" aria-hidden="true"></div>
+            <img
+              src="./image/mathan.jpeg"
+              alt="Portrait of Mathan M"
+              class="about-blob-photo"
+              width="370"
+              height="390"
+              loading="lazy"
+            >
+
+            <div class="doodle-callout doodle-callout--about" data-floating-doodle>
+              <span>Create Together</span>
+              <svg width="86" height="36" viewBox="0 0 86 36" fill="none" aria-hidden="true">
+                <path d="M8 6C30 4 56 14 68 30M68 30L56 28M68 30L71 18" stroke="#fff21a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <div class="floating-exp-badge">
+              <span class="floating-exp-num">3+</span>
+              <span class="floating-exp-label">Years of<br>Experience</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow eyebrow--purple">ABOUT ME</span>
+          <h2 class="section-heading">I&rsquo;m Mathan M &mdash; Frontend &amp; Mobile Developer</h2>
+          <p class="section-lead">
+            Based in Bengaluru, India (Open to Remote &amp; Tamil Nadu). Focused on reusable component architecture, conditional multi-step forms, and reliable REST API integration across React, Angular, React Native, and Ionic.
+          </p>
+
+          <div class="about-stats">
+            <div class="about-stat-box">
+              <div class="about-stat-value">3+ Years</div>
+              <div class="about-stat-label">Experience</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-value">7+ Live</div>
+              <div class="about-stat-label">Apps Shipped</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-value">React &amp; Angular</div>
+              <div class="about-stat-label">Core Stack</div>
+            </div>
+          </div>
+
+          <a href="./Mathan_M_Frontend_Developer.pdf" download class="btn-pill btn-pill--yellow">
+            <span>Download Resume</span>
+            <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Work Experience & Office Projects -->
+    <section id="experience" class="section">
+      <div class="dot-grid dot-grid--bl" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow eyebrow--purple">WORK EXPERIENCE &amp; OFFICE PROJECTS</span>
+        <h2 class="section-heading">Production Experience &amp; Deliverables</h2>
+        <p class="section-lead" style="margin-bottom: var(--space-6);">
+          Key enterprise applications and mobile products built in production.
+        </p>
+
+        <div class="timeline" id="experience-timeline">
+          <div class="timeline-line" id="timeline-line" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Personal Projects (Scalable Filterable Grid) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="projects-header-row">
+          <div>
+            <span class="eyebrow eyebrow--yellow">PERSONAL PROJECTS</span>
+            <h2 class="section-heading" style="margin-bottom:0;">Featured Personal Projects</h2>
+          </div>
+
+          <div class="filter-tabs" id="personal-filter-bar" role="group" aria-label="Filter personal projects by category"></div>
+        </div>
+
+        <div class="personal-projects-grid" id="personal-projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Technical Skills -->
+    <section id="skills" class="section">
+      <div class="container skills-split">
+        <div>
+          <span class="eyebrow eyebrow--purple">MY SKILLS</span>
+          <h2 class="section-heading">Tech Skills That Bring Ideas to Life</h2>
+          <p class="section-lead" style="margin-bottom: var(--space-5);">
+            Production-tested across enterprise web portals, consumer mobile apps, and full-stack Supabase architectures.
+          </p>
+          <a href="#projects" class="btn-pill btn-pill--outline">
+            <span>Explore Projects</span>
+            <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="skills-right-col">
+          <div class="skills-cards-grid" id="skills-cards-grid"></div>
+          <div class="skills-marquee-viewport" aria-label="Tools and Languages">
+            <div class="skills-marquee-track" id="tools-pill-strip"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <span class="eyebrow eyebrow--yellow">ACADEMIC BACKGROUND</span>
+        <h2 class="section-heading">Education</h2>
+        <div id="education-card"></div>
+      </div>
+    </section>
+
+    <!-- 7. Contact (Inline 2-Column Card) -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card-split">
+          <div class="cta-corner-shape cta-corner-shape--purple" aria-hidden="true"></div>
+          <div class="cta-corner-shape cta-corner-shape--yellow" aria-hidden="true"></div>
+
+          <div class="contact-info-col">
+            <span class="eyebrow eyebrow--yellow">LET&rsquo;S TALK</span>
+            <h2 class="section-heading" style="margin-bottom:var(--space-2);">Got a Project or Role in Mind?</h2>
+            <p class="section-lead" style="margin-bottom:var(--space-5);">
+              Open to Frontend &amp; Mobile opportunities in Bengaluru, Remote &amp; Tamil Nadu.
+            </p>
+
+            <div class="contact-direct-links">
+              <a href="mailto:Mathan281101@gmail.com" class="contact-direct-link">
+                <span class="contact-direct-label">Email</span>
+                <span class="contact-direct-value">Mathan281101@gmail.com</span>
+              </a>
+              <a href="tel:+919626132321" class="contact-direct-link">
+                <span class="contact-direct-label">Phone</span>
+                <span class="contact-direct-value">+91 96261 32321</span>
+              </a>
+            </div>
+
+            <div class="contact-copy-actions">
+              <button type="button" class="btn-pill btn-pill--outline btn-pill--sm" data-copy="Mathan281101@gmail.com" data-copy-label="Email">
+                <span>Copy Email</span>
+              </button>
+              <button type="button" class="btn-pill btn-pill--outline btn-pill--sm" data-copy="+91 96261 32321" data-copy-label="Phone">
+                <span>Copy Phone</span>
+              </button>
+            </div>
+
+            <div class="social-row">
+              <a href="https://linkedin.com/in/mathan-m-658513220" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn profile" title="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="https://github.com/Mathan281101" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub profile" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-col">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" autocomplete="name" placeholder="Your name" required>
+                  <span class="field-error" id="error-name" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" name="email" autocomplete="email" placeholder="you@company.com" required>
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-phone">Phone Number (Optional)</label>
+                <input type="tel" id="contact-phone" name="phone" autocomplete="tel" placeholder="+91 98765 43210">
+                <span class="field-error" id="error-phone" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="contact-message">Your Message</label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Tell me about the role or project..." required></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <div>
+                <button type="submit" class="btn-pill btn-pill--yellow">
+                  <span>Send Message</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <a href="#home" class="brand-lockup" aria-label="Back to top">
+        <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#202020" stroke="rgba(255,255,255,0.12)"/>
+          <path d="M9 29V11L20 22L31 11V29" stroke="#fff21a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="20" cy="11" r="2.8" fill="#A66BFF"/>
+        </svg>
+        <span class="brand-name">Mathan M</span>
+      </a>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="social-row">
+        <a href="https://linkedin.com/in/mathan-m-658513220" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com/Mathan281101" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </a>
+      </div>
+
+      <span class="footer-copy">&copy; 2026 Mathan M. All rights reserved.</span>
     </div>
-  </section>
+  </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="./js/main.js"></script>
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 </body>
-
 </html>

@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Design Tokens — Bold Creative Editorial System (#171717 / #fff21a / #A66BFF)
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces (Dark Default) */
+  --bg-primary: #171717;
+  --bg-card: #202020;
+  --bg-elevated: #282828;
+  --bg-glass: rgba(23, 23, 23, 0.84);
+  --bg-modal-backdrop: rgba(10, 10, 10, 0.8);
+
+  /* Brand Accents */
+  --accent-yellow: #fff21a;
+  --accent-yellow-hover: #f5e600;
+  --on-yellow: #171717;
+  --accent-purple: #a66bff;
+  --accent-purple-soft: rgba(166, 107, 255, 0.14);
+  --accent-yellow-soft: rgba(255, 242, 26, 0.12);
+
+  /* Text Hierarchy */
+  --text-primary: #ffffff;
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --dot-color: rgba(255, 255, 255, 0.12);
+
+  /* Status */
+  --error: #ff6b6b;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-script: "Caveat", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.05rem, 1rem + 0.25vw, 1.15rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.55rem);
+  --text-2xl: clamp(1.85rem, 3.2vw, 2.5rem);
+  --text-display: clamp(2.5rem, 4.8vw, 3.75rem);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --section-y: clamp(4.5rem, 8.5vw, 7.5rem);
+
+  /* Layout */
+  --container-max: 1240px;
+  --container-px: clamp(1.25rem, 4vw, 2.5rem);
+  --nav-height: 76px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 18px 40px -16px rgba(0, 0, 0, 0.6);
+  --shadow-yellow: 0 10px 30px -10px rgba(255, 242, 26, 0.35);
+
+  /* Z-Index */
+  --z-base: 1;
+  --z-header: 50;
+  --z-progress: 60;
+  --z-modal: 80;
+  --z-toast: 100;
+}
+
+/* Crisp Light Mode Toggle */
+[data-theme="light"] {
+  --bg-primary: #f9f9fb;
+  --bg-card: #ffffff;
+  --bg-elevated: #f1f1f6;
+  --bg-glass: rgba(249, 249, 251, 0.88);
+  --bg-modal-backdrop: rgba(23, 23, 23, 0.58);
+
+  --accent-purple: #7c3aed;
+  --accent-purple-soft: rgba(124, 58, 237, 0.1);
+  --accent-yellow-soft: rgba(255, 242, 26, 0.35);
+
+  --text-primary: #171717;
+  --text-secondary: #3f3f46;
+  --text-muted: #71717a;
+
+  --border-subtle: rgba(23, 23, 23, 0.08);
+  --border-strong: rgba(23, 23, 23, 0.18);
+  --dot-color: rgba(23, 23, 23, 0.12);
+
+  --error: #dc2626;
+  --shadow-card: 0 16px 36px -16px rgba(23, 23, 23, 0.12);
+  --shadow-yellow: 0 10px 26px -10px rgba(202, 188, 0, 0.35);
+}
